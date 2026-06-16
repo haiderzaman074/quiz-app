@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798730727438",
+    "project_id": "problem-f6e03",
+    "storage_bucket": "problem-f6e03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798730727438:android:6ec897ad6dc93ba62c0c5f",
+        "android_client_info": {
+          "package_name": "com.example.quiz_time"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLyattky-L5VnIX6ZpqkJOlQCkp4leAkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
